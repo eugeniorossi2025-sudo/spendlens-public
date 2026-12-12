@@ -4,73 +4,12 @@ import type { SpendingProject } from "../projects";
 // Review manually before merging into projects.ts.
 export const generatedPiacenzaDossiers = [
   {
-    "slug": "piacenza-affidamento-ai-sensi-dell-art-50-comma-1-lett-b-del-servizio-di-gestione-del-parc",
-    "code": "PC-RAW-20260510-01",
-    "title": "AFFIDAMENTO AI SENSI DELL'ART. 50 COMMA 1 LETT.) B DEL SERVIZIO DI GESTIONE DEL PARCHEGGIO VELOCIPEDI / MOTOCICLI / AUTOVEICOLI E DEI SERVIZI DI BIKE SHARING, MANUTENZIONE DELLE BICICLETTE COMUNALI E MARCATURA BICI PRESSO LA STAZIONE FERROVIARIA DI P. LE MARCONI PER IL PERIODO 1&#xB0; APRILE 2026 (O COMUNQUE DALLA DATA DEL VERBALE DI CONSEGNA DEL SERVIZIO) AL 31 MARZO 2027.",
+    "slug": "piacenza-servizio-di-street-tutor-in-attuazione-del-progetto-mizar-un-progetto-per-la-sicu",
+    "code": "PC-RAW-20261212-01",
+    "title": "SERVIZIO DI STREET TUTOR, IN ATTUAZIONE DEL PROGETTO MIZAR, UN PROGETTO PER LA SICUREZZA URBANA INTEGRATA E LA PROMOZIONE SOCIALE DELLA ZONA DI VIALE DANTE E LIMITROFE DELLA CITTA' DI PIACENZA",
     "authority": "Comune di Piacenza",
     "location": "Piacenza, Italia",
-    "sector": "Spesa pubblica locale",
-    "contractor": null,
-    "procurementMethod": "Esito di gara",
-    "statusLabel": "Conclusa - Aggiudicata",
-    "summary": "Bozza generata da finding pubblico su Piacenza. Fonte primaria: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp. Dati mancanti rilevati: 2.",
-    "budgetPlanned": null,
-    "budgetActual": null,
-    "timelinePlannedDays": null,
-    "timelineActualDays": null,
-    "completionPct": 0,
-    "updatedAt": "2026-05-10",
-    "dataCoveragePct": 60,
-    "sourceCount": 1,
-    "sourceQuality": "medium",
-    "dossierStrength": "partial",
-    "dossierNote": "Dossier parziale generato da finding automatico: richiede revisione umana prima della pubblicazione.",
-    "valueKind": "not-published",
-    "valueNote": "Valore economico non disponibile nella ricerca grezza.",
-    "evidence": [
-      {
-        "label": "CIG",
-        "value": "BB063D0302 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      },
-      {
-        "label": "Procedura",
-        "value": "Esito di gara (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      },
-      {
-        "label": "Data pubblicazione",
-        "value": "30/04/2026 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      },
-      {
-        "label": "Stato avanzamento",
-        "value": "Conclusa - Aggiudicata (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      }
-    ],
-    "missingFacts": [
-      "Importo/base di gara non estratto automaticamente.",
-      "Aggiudicatario/affidatario non estratto automaticamente."
-    ],
-    "sources": [
-      {
-        "label": "Portale Appalti Comune di Piacenza - Esiti",
-        "url": "https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp",
-        "note": "portale-appalti; confidenza high; status 200."
-      }
-    ],
-    "milestones": [
-      {
-        "date": "30/04/2026",
-        "label": "Data pubblicazione",
-        "note": "Data estratta automaticamente dalla fonte https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp; richiede verifica."
-      }
-    ]
-  },
-  {
-    "slug": "piacenza-affidamento-ai-sensi-dell-art-50-comma-1-lett-b-del-d-lgs-36-2023-del-servizio-di",
-    "code": "PC-RAW-20260510-02",
-    "title": "AFFIDAMENTO, AI SENSI DELL'ART.. 50, COMMA 1 LETT. B) DEL D. LGS. 36/2023, DEL SERVIZIO DI PROGETTAZIONE E DIREZIONE LAVORI PER LALLESTIMENTO DEL MUSEO CIVICO DI STORIA NATURALE PALAZZO DEL GOVERNATORE- PIACENZA, PER IL PERIODO DAL 04 MAGGIO 2026 FINO ALLA CONSEGNA DELLALLESTIMENTO E DELLE RELATIVE CERTIFICAZIONI.",
-    "authority": "Comune di Piacenza",
-    "location": "Piacenza, Italia",
-    "sector": "Spesa pubblica locale",
+    "sector": "Inclusione e servizi sociali",
     "contractor": null,
     "procurementMethod": "Esito di gara",
     "statusLabel": "Conclusa - Emesso contratto/ordine",
@@ -80,7 +19,7 @@ export const generatedPiacenzaDossiers = [
     "timelinePlannedDays": null,
     "timelineActualDays": null,
     "completionPct": 0,
-    "updatedAt": "2026-05-10",
+    "updatedAt": "2026-12-12",
     "dataCoveragePct": 60,
     "sourceCount": 1,
     "sourceQuality": "medium",
@@ -91,7 +30,7 @@ export const generatedPiacenzaDossiers = [
     "evidence": [
       {
         "label": "CIG",
-        "value": "BB701C264E (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+        "value": "BDF172E492 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
       },
       {
         "label": "Procedura",
@@ -99,7 +38,7 @@ export const generatedPiacenzaDossiers = [
       },
       {
         "label": "Data pubblicazione",
-        "value": "28/04/2026 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+        "value": "11/12/2026 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
       },
       {
         "label": "Stato avanzamento",
@@ -119,16 +58,199 @@ export const generatedPiacenzaDossiers = [
     ],
     "milestones": [
       {
-        "date": "28/04/2026",
+        "date": "11/12/2026",
         "label": "Data pubblicazione",
         "note": "Data estratta automaticamente dalla fonte https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp; richiede verifica."
       }
     ]
   },
   {
-    "slug": "piacenza-procedura-aperta-per-laffidamento-del-servizio-di-gestione-del-gattile-comunale-i",
-    "code": "PC-RAW-20260510-03",
-    "title": "PROCEDURA APERTA PER LAFFIDAMENTO DEL SERVIZIO DI GESTIONE DEL GATTILE COMUNALE IN LOCALITA' \"LE BOTTEGHE DI LE MOSE\" E ATTIVIT CORRELATE PER IL PERIODO dal 01/02/2026 O comunque dalla data Del VERBALE DI CONSEGNA DEL SERVIZIO AL 31/03/2029 (38 MESI).",
+    "slug": "piacenza-affidamento-ai-sensi-dell-art-50-comma-1-lett-b-del-d-lgs-36-2023-del-servizio-di",
+    "code": "PC-RAW-20261212-02",
+    "title": "AFFIDAMENTO, AI SENSI DELL'ART.. 50, COMMA 1 LETT. B) DEL D. LGS. 36/2023, DEL SERVIZIO DI TRASPORTO DELLUTENZA ANZIANA AUTOSUFFICIENTE NELLAMBITO DEL PROGRAMMA DI ATTIVIT SOCIO-RICREATIVE PROMOSSE DAL COMUNE DI PIACENZA, PER IL PERIODO DAL 01/01/2027 AL 31/12/2028",
+    "authority": "Comune di Piacenza",
+    "location": "Piacenza, Italia",
+    "sector": "Mobilita e trasporti",
+    "contractor": null,
+    "procurementMethod": "Esito di gara",
+    "statusLabel": "Conclusa - Aggiudicata",
+    "summary": "Bozza generata da finding pubblico su Piacenza. Fonte primaria: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp. Dati mancanti rilevati: 2.",
+    "budgetPlanned": null,
+    "budgetActual": null,
+    "timelinePlannedDays": null,
+    "timelineActualDays": null,
+    "completionPct": 0,
+    "updatedAt": "2026-12-12",
+    "dataCoveragePct": 60,
+    "sourceCount": 1,
+    "sourceQuality": "medium",
+    "dossierStrength": "partial",
+    "dossierNote": "Dossier parziale generato da finding automatico: richiede revisione umana prima della pubblicazione.",
+    "valueKind": "not-published",
+    "valueNote": "Valore economico non disponibile nella ricerca grezza.",
+    "evidence": [
+      {
+        "label": "CIG",
+        "value": "BE3A2B4013 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      },
+      {
+        "label": "Procedura",
+        "value": "Esito di gara (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      },
+      {
+        "label": "Data pubblicazione",
+        "value": "10/12/2026 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      },
+      {
+        "label": "Stato avanzamento",
+        "value": "Conclusa - Aggiudicata (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      }
+    ],
+    "missingFacts": [
+      "Importo/base di gara non estratto automaticamente.",
+      "Aggiudicatario/affidatario non estratto automaticamente."
+    ],
+    "sources": [
+      {
+        "label": "Portale Appalti Comune di Piacenza - Esiti",
+        "url": "https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp",
+        "note": "portale-appalti; confidenza high; status 200."
+      }
+    ],
+    "milestones": [
+      {
+        "date": "10/12/2026",
+        "label": "Data pubblicazione",
+        "note": "Data estratta automaticamente dalla fonte https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp; richiede verifica."
+      }
+    ]
+  },
+  {
+    "slug": "piacenza-affidamento-del-servizio-ai-cancelli-presso-il-mercato-ortofrutticolo-di-via-piem",
+    "code": "PC-RAW-20261212-03",
+    "title": "AFFIDAMENTO DEL SERVIZIO AI CANCELLI PRESSO IL MERCATO ORTOFRUTTICOLO DI VIA PIEMONTE, RISERVATO A COOPERATIVE SOCIALI DI TIPO B E LORO CONSORZI DI TIPO C (L. 381/1991 E L. R. 12/2014) PER IL PERIODO DAL 01/01/2027 AL 31/10/2027",
+    "authority": "Comune di Piacenza",
+    "location": "Piacenza, Italia",
+    "sector": "Spesa pubblica locale",
+    "contractor": null,
+    "procurementMethod": "Esito di gara",
+    "statusLabel": "Conclusa - Aggiudicata",
+    "summary": "Bozza generata da finding pubblico su Piacenza. Fonte primaria: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp. Dati mancanti rilevati: 2.",
+    "budgetPlanned": null,
+    "budgetActual": null,
+    "timelinePlannedDays": null,
+    "timelineActualDays": null,
+    "completionPct": 0,
+    "updatedAt": "2026-12-12",
+    "dataCoveragePct": 60,
+    "sourceCount": 1,
+    "sourceQuality": "medium",
+    "dossierStrength": "partial",
+    "dossierNote": "Dossier parziale generato da finding automatico: richiede revisione umana prima della pubblicazione.",
+    "valueKind": "not-published",
+    "valueNote": "Valore economico non disponibile nella ricerca grezza.",
+    "evidence": [
+      {
+        "label": "CIG",
+        "value": "BE2DE25B82 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      },
+      {
+        "label": "Procedura",
+        "value": "Esito di gara (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      },
+      {
+        "label": "Data pubblicazione",
+        "value": "10/12/2026 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      },
+      {
+        "label": "Stato avanzamento",
+        "value": "Conclusa - Aggiudicata (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      }
+    ],
+    "missingFacts": [
+      "Importo/base di gara non estratto automaticamente.",
+      "Aggiudicatario/affidatario non estratto automaticamente."
+    ],
+    "sources": [
+      {
+        "label": "Portale Appalti Comune di Piacenza - Esiti",
+        "url": "https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp",
+        "note": "portale-appalti; confidenza high; status 200."
+      }
+    ],
+    "milestones": [
+      {
+        "date": "10/12/2026",
+        "label": "Data pubblicazione",
+        "note": "Data estratta automaticamente dalla fonte https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp; richiede verifica."
+      }
+    ]
+  },
+  {
+    "slug": "piacenza-contratto-attuativo-n-13-dell-accordo-quadro-approvato-con-determinazione-n-3843-",
+    "code": "PC-RAW-20261212-04",
+    "title": "CONTRATTO ATTUATIVO N. 13 DELL'ACCORDO QUADRO APPROVATO CON DETERMINAZIONE N. 3843 DEL 23.12.2025",
+    "authority": "Comune di Piacenza",
+    "location": "Piacenza, Italia",
+    "sector": "Spesa pubblica locale",
+    "contractor": null,
+    "procurementMethod": "Esito di gara",
+    "statusLabel": "Conclusa - Aggiudicata",
+    "summary": "Bozza generata da finding pubblico su Piacenza. Fonte primaria: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp. Dati mancanti rilevati: 2.",
+    "budgetPlanned": null,
+    "budgetActual": null,
+    "timelinePlannedDays": null,
+    "timelineActualDays": null,
+    "completionPct": 0,
+    "updatedAt": "2026-12-12",
+    "dataCoveragePct": 60,
+    "sourceCount": 1,
+    "sourceQuality": "medium",
+    "dossierStrength": "partial",
+    "dossierNote": "Dossier parziale generato da finding automatico: richiede revisione umana prima della pubblicazione.",
+    "valueKind": "not-published",
+    "valueNote": "Valore economico non disponibile nella ricerca grezza.",
+    "evidence": [
+      {
+        "label": "CIG",
+        "value": "BE14698932 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      },
+      {
+        "label": "Procedura",
+        "value": "Esito di gara (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      },
+      {
+        "label": "Data pubblicazione",
+        "value": "10/12/2026 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      },
+      {
+        "label": "Stato avanzamento",
+        "value": "Conclusa - Aggiudicata (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      }
+    ],
+    "missingFacts": [
+      "Importo/base di gara non estratto automaticamente.",
+      "Aggiudicatario/affidatario non estratto automaticamente."
+    ],
+    "sources": [
+      {
+        "label": "Portale Appalti Comune di Piacenza - Esiti",
+        "url": "https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp",
+        "note": "portale-appalti; confidenza high; status 200."
+      }
+    ],
+    "milestones": [
+      {
+        "date": "10/12/2026",
+        "label": "Data pubblicazione",
+        "note": "Data estratta automaticamente dalla fonte https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp; richiede verifica."
+      }
+    ]
+  },
+  {
+    "slug": "piacenza-procedura-aperta-per-l-affidamento-del-servizio-di-controllo-qualit-della-ristora",
+    "code": "PC-RAW-20261212-05",
+    "title": "PROCEDURA APERTA PER L'AFFIDAMENTO DEL SERVIZIO DI CONTROLLO QUALIT DELLA RISTORAZIONE SCOLASTICA PRESSO I NIDI DINFANZIA COMUNALI E LE SCUOLE STATALI DINFANZIA, PRIMARIE E SECONDARIE DI PRIMO GRADO DEL COMUNE DI PIACENZA, PER IL PERIODO DAL 01/09/2026 AL 31/07/2029.",
     "authority": "Comune di Piacenza",
     "location": "Piacenza, Italia",
     "sector": "Spesa pubblica locale",
@@ -141,7 +263,7 @@ export const generatedPiacenzaDossiers = [
     "timelinePlannedDays": null,
     "timelineActualDays": null,
     "completionPct": 0,
-    "updatedAt": "2026-05-10",
+    "updatedAt": "2026-12-12",
     "dataCoveragePct": 60,
     "sourceCount": 1,
     "sourceQuality": "medium",
@@ -152,7 +274,7 @@ export const generatedPiacenzaDossiers = [
     "evidence": [
       {
         "label": "CIG",
-        "value": "B94EB47484 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+        "value": "BC1685501B (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
       },
       {
         "label": "Procedura",
@@ -160,7 +282,7 @@ export const generatedPiacenzaDossiers = [
       },
       {
         "label": "Data pubblicazione",
-        "value": "24/04/2026 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+        "value": "10/12/2026 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
       },
       {
         "label": "Stato avanzamento",
@@ -180,16 +302,199 @@ export const generatedPiacenzaDossiers = [
     ],
     "milestones": [
       {
-        "date": "24/04/2026",
+        "date": "10/12/2026",
         "label": "Data pubblicazione",
         "note": "Data estratta automaticamente dalla fonte https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp; richiede verifica."
       }
     ]
   },
   {
-    "slug": "piacenza-affidamento-diretto-dei-lavori-di-manutenzione-straordinaria-presso-le-segreterie",
-    "code": "PC-RAW-20260510-04",
-    "title": "AFFIDAMENTO DIRETTO DEI LAVORI DI MANUTENZIONE STRAORDINARIA PRESSO LE SEGRETERIE DELLE SCUOLE COMUNALI",
+    "slug": "piacenza-contratto-attuativo-n-12-dell-accordo-quadro-approvato-con-determinazione-n-3843-",
+    "code": "PC-RAW-20261212-06",
+    "title": "CONTRATTO ATTUATIVO N. 12 DELL'ACCORDO QUADRO APPROVATO CON DETERMINAZIONE N. 3843 DEL 23.12.2025",
+    "authority": "Comune di Piacenza",
+    "location": "Piacenza, Italia",
+    "sector": "Spesa pubblica locale",
+    "contractor": null,
+    "procurementMethod": "Esito di gara",
+    "statusLabel": "Conclusa - Emesso contratto/ordine",
+    "summary": "Bozza generata da finding pubblico su Piacenza. Fonte primaria: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp. Dati mancanti rilevati: 2.",
+    "budgetPlanned": null,
+    "budgetActual": null,
+    "timelinePlannedDays": null,
+    "timelineActualDays": null,
+    "completionPct": 0,
+    "updatedAt": "2026-12-12",
+    "dataCoveragePct": 60,
+    "sourceCount": 1,
+    "sourceQuality": "medium",
+    "dossierStrength": "partial",
+    "dossierNote": "Dossier parziale generato da finding automatico: richiede revisione umana prima della pubblicazione.",
+    "valueKind": "not-published",
+    "valueNote": "Valore economico non disponibile nella ricerca grezza.",
+    "evidence": [
+      {
+        "label": "CIG",
+        "value": "BE145EBA6E (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      },
+      {
+        "label": "Procedura",
+        "value": "Esito di gara (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      },
+      {
+        "label": "Data pubblicazione",
+        "value": "10/12/2026 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      },
+      {
+        "label": "Stato avanzamento",
+        "value": "Conclusa - Emesso contratto/ordine (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      }
+    ],
+    "missingFacts": [
+      "Importo/base di gara non estratto automaticamente.",
+      "Aggiudicatario/affidatario non estratto automaticamente."
+    ],
+    "sources": [
+      {
+        "label": "Portale Appalti Comune di Piacenza - Esiti",
+        "url": "https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp",
+        "note": "portale-appalti; confidenza high; status 200."
+      }
+    ],
+    "milestones": [
+      {
+        "date": "10/12/2026",
+        "label": "Data pubblicazione",
+        "note": "Data estratta automaticamente dalla fonte https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp; richiede verifica."
+      }
+    ]
+  },
+  {
+    "slug": "piacenza-percorso-formativo-e-di-accompagnamento-rivolto-a-un-gruppo-di-dipendenti-individ",
+    "code": "PC-RAW-20261212-07",
+    "title": "PERCORSO FORMATIVO E DI ACCOMPAGNAMENTO RIVOLTO A UN GRUPPO DI DIPENDENTI INDIVIDUATI QUALI MENTORI PER IL TRASFERIMENTO DI COMPETENZE TRA DIVERSE GENERAZIONI DI DIPENDENTI (PROGETTO \"GENERAZIONI\" - LEADERSHIP DI II LIVELLO PER LA VALORIZZAZIONE DELL'ESPERIENZA ED IL TRASFERIMENTO DELLE COMPETENZE",
+    "authority": "Comune di Piacenza",
+    "location": "Piacenza, Italia",
+    "sector": "Spesa pubblica locale",
+    "contractor": null,
+    "procurementMethod": "Esito di gara",
+    "statusLabel": "Conclusa - Aggiudicata",
+    "summary": "Bozza generata da finding pubblico su Piacenza. Fonte primaria: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp. Dati mancanti rilevati: 2.",
+    "budgetPlanned": null,
+    "budgetActual": null,
+    "timelinePlannedDays": null,
+    "timelineActualDays": null,
+    "completionPct": 0,
+    "updatedAt": "2026-12-12",
+    "dataCoveragePct": 60,
+    "sourceCount": 1,
+    "sourceQuality": "medium",
+    "dossierStrength": "partial",
+    "dossierNote": "Dossier parziale generato da finding automatico: richiede revisione umana prima della pubblicazione.",
+    "valueKind": "not-published",
+    "valueNote": "Valore economico non disponibile nella ricerca grezza.",
+    "evidence": [
+      {
+        "label": "CIG",
+        "value": "BDE4D8F287 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      },
+      {
+        "label": "Procedura",
+        "value": "Esito di gara (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      },
+      {
+        "label": "Data pubblicazione",
+        "value": "09/12/2026 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      },
+      {
+        "label": "Stato avanzamento",
+        "value": "Conclusa - Aggiudicata (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      }
+    ],
+    "missingFacts": [
+      "Importo/base di gara non estratto automaticamente.",
+      "Aggiudicatario/affidatario non estratto automaticamente."
+    ],
+    "sources": [
+      {
+        "label": "Portale Appalti Comune di Piacenza - Esiti",
+        "url": "https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp",
+        "note": "portale-appalti; confidenza high; status 200."
+      }
+    ],
+    "milestones": [
+      {
+        "date": "09/12/2026",
+        "label": "Data pubblicazione",
+        "note": "Data estratta automaticamente dalla fonte https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp; richiede verifica."
+      }
+    ]
+  },
+  {
+    "slug": "piacenza-affidamento-ai-sensi-dell-art-50-comma-1-lett-b-del-d-lgs-36-2023-del-servizio--2",
+    "code": "PC-RAW-20261212-08",
+    "title": "AFFIDAMENTO, AI SENSI DELL'ART.. 50, COMMA 1 LETT. B) DEL D. LGS. 36/2023, DEL SERVIZIO DI REALIZZAZIONE DI UN ARCHIVIO FOTOGRAFICO E DI VALORIZZAZIONE DEL PATRIMONIO MUSEALE C/O LA NUOVA SEDE DEL MUSEO DI PALAZZO DEL GOVERNATORE- PIAZZA CAVALLI",
+    "authority": "Comune di Piacenza",
+    "location": "Piacenza, Italia",
+    "sector": "Patrimonio e spazi pubblici",
+    "contractor": null,
+    "procurementMethod": "Esito di gara",
+    "statusLabel": "Conclusa - Emesso contratto/ordine",
+    "summary": "Bozza generata da finding pubblico su Piacenza. Fonte primaria: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp. Dati mancanti rilevati: 2.",
+    "budgetPlanned": null,
+    "budgetActual": null,
+    "timelinePlannedDays": null,
+    "timelineActualDays": null,
+    "completionPct": 0,
+    "updatedAt": "2026-12-12",
+    "dataCoveragePct": 60,
+    "sourceCount": 1,
+    "sourceQuality": "medium",
+    "dossierStrength": "partial",
+    "dossierNote": "Dossier parziale generato da finding automatico: richiede revisione umana prima della pubblicazione.",
+    "valueKind": "not-published",
+    "valueNote": "Valore economico non disponibile nella ricerca grezza.",
+    "evidence": [
+      {
+        "label": "CIG",
+        "value": "BE2DF4DFC5 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      },
+      {
+        "label": "Procedura",
+        "value": "Esito di gara (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      },
+      {
+        "label": "Data pubblicazione",
+        "value": "09/12/2026 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      },
+      {
+        "label": "Stato avanzamento",
+        "value": "Conclusa - Emesso contratto/ordine (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+      }
+    ],
+    "missingFacts": [
+      "Importo/base di gara non estratto automaticamente.",
+      "Aggiudicatario/affidatario non estratto automaticamente."
+    ],
+    "sources": [
+      {
+        "label": "Portale Appalti Comune di Piacenza - Esiti",
+        "url": "https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp",
+        "note": "portale-appalti; confidenza high; status 200."
+      }
+    ],
+    "milestones": [
+      {
+        "date": "09/12/2026",
+        "label": "Data pubblicazione",
+        "note": "Data estratta automaticamente dalla fonte https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp; richiede verifica."
+      }
+    ]
+  },
+  {
+    "slug": "piacenza-affidamento-diretto-ai-sensi-dell-art-50-comma-1-lett-b-del-servizio-di-ideazione",
+    "code": "PC-RAW-20261212-09",
+    "title": "AFFIDAMENTO DIRETTO AI SENSI DELL'ART. 50 COMMA 1 LETT. B DEL SERVIZIO DI IDEAZIONE, DIREZIONE ARTISTICA, PROMOZIONE, ALLESTIMENTO E REALIZZAZIONE DELL'EVENTO DI ANIMAZIONE URBANA E INTRATTENIMENTO PER LA CITTADINANZA DENOMINATO \"CAPODANNO 2026\"(31 DICEMBRE 2026)",
     "authority": "Comune di Piacenza",
     "location": "Piacenza, Italia",
     "sector": "Spesa pubblica locale",
@@ -202,7 +507,7 @@ export const generatedPiacenzaDossiers = [
     "timelinePlannedDays": null,
     "timelineActualDays": null,
     "completionPct": 0,
-    "updatedAt": "2026-05-10",
+    "updatedAt": "2026-12-12",
     "dataCoveragePct": 60,
     "sourceCount": 1,
     "sourceQuality": "medium",
@@ -213,7 +518,7 @@ export const generatedPiacenzaDossiers = [
     "evidence": [
       {
         "label": "CIG",
-        "value": "BB3B7A680F (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+        "value": "BE1FD6EABA (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
       },
       {
         "label": "Procedura",
@@ -221,7 +526,7 @@ export const generatedPiacenzaDossiers = [
       },
       {
         "label": "Data pubblicazione",
-        "value": "22/04/2026 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+        "value": "09/12/2026 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
       },
       {
         "label": "Stato avanzamento",
@@ -241,315 +546,56 @@ export const generatedPiacenzaDossiers = [
     ],
     "milestones": [
       {
-        "date": "22/04/2026",
+        "date": "09/12/2026",
         "label": "Data pubblicazione",
         "note": "Data estratta automaticamente dalla fonte https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp; richiede verifica."
       }
     ]
   },
   {
-    "slug": "piacenza-servizio-tecnico-specialistico-di-assistenza-archeologica-relativa-al-progetto-di",
-    "code": "PC-RAW-20260510-05",
-    "title": "SERVIZIO TECNICO SPECIALISTICO DI ASSISTENZA ARCHEOLOGICA RELATIVA AL PROGETTO DI INSTALLAZIONE DI PENSILINE FOTOVOLTAICHE PARCHEGGIO SCAMBIATORE COMPRESO TRA VIALE MALTA E VIA PALMERIO",
+    "slug": "piacenza-viabilita-aria-inquinamento-mobilita-sostenibile-leggi-di-piu-notizie-10-dicembre",
+    "code": "PC-RAW-20261212-10",
+    "title": "Viabilità Aria Inquinamento Mobilità sostenibile Leggi di più Notizie 10 dicembre 2026 Temporanea sospensione dei servizi anagrafici prevista per sabato 12 dicembre Gli sportelli polifunzionali QuiC resteranno regolarmen",
     "authority": "Comune di Piacenza",
     "location": "Piacenza, Italia",
-    "sector": "Spesa pubblica locale",
+    "sector": "Inclusione e servizi sociali",
     "contractor": null,
-    "procurementMethod": "Esito di gara",
-    "statusLabel": "Conclusa - Aggiudicata",
-    "summary": "Bozza generata da finding pubblico su Piacenza. Fonte primaria: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp. Dati mancanti rilevati: 2.",
+    "procurementMethod": "Procedura di gara",
+    "statusLabel": "Stato non estratto",
+    "summary": "Bozza generata da finding pubblico su Piacenza. Fonte primaria: https://www.comune.piacenza.it/. Dati mancanti rilevati: 5.",
     "budgetPlanned": null,
     "budgetActual": null,
     "timelinePlannedDays": null,
     "timelineActualDays": null,
     "completionPct": 0,
-    "updatedAt": "2026-05-10",
-    "dataCoveragePct": 60,
+    "updatedAt": "2026-12-12",
+    "dataCoveragePct": 20,
     "sourceCount": 1,
-    "sourceQuality": "medium",
+    "sourceQuality": "low",
     "dossierStrength": "partial",
     "dossierNote": "Dossier parziale generato da finding automatico: richiede revisione umana prima della pubblicazione.",
     "valueKind": "not-published",
     "valueNote": "Valore economico non disponibile nella ricerca grezza.",
     "evidence": [
       {
-        "label": "CIG",
-        "value": "BB58A6C9A0 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      },
-      {
         "label": "Procedura",
-        "value": "Esito di gara (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      },
-      {
-        "label": "Data pubblicazione",
-        "value": "22/04/2026 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      },
-      {
-        "label": "Stato avanzamento",
-        "value": "Conclusa - Aggiudicata (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
+        "value": "Procedura di gara (fonte: https://www.comune.piacenza.it/)"
       }
     ],
     "missingFacts": [
+      "CIG non estratto automaticamente.",
       "Importo/base di gara non estratto automaticamente.",
-      "Aggiudicatario/affidatario non estratto automaticamente."
+      "Aggiudicatario/affidatario non estratto automaticamente.",
+      "Cronologia/date procedurali non estratte automaticamente.",
+      "Stato avanzamento procedura non estratto automaticamente."
     ],
     "sources": [
       {
-        "label": "Portale Appalti Comune di Piacenza - Esiti",
-        "url": "https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp",
-        "note": "portale-appalti; confidenza high; status 200."
+        "label": "Comune di Piacenza",
+        "url": "https://www.comune.piacenza.it/",
+        "note": "comune-piacenza; confidenza high; status 200."
       }
     ],
-    "milestones": [
-      {
-        "date": "22/04/2026",
-        "label": "Data pubblicazione",
-        "note": "Data estratta automaticamente dalla fonte https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp; richiede verifica."
-      }
-    ]
-  },
-  {
-    "slug": "piacenza-servizio-di-ingegneria-e-architettura-per-il-collaudo-statico-relativo-all-interv",
-    "code": "PC-RAW-20260510-06",
-    "title": "SERVIZIO DI INGEGNERIA E ARCHITETTURA PER IL COLLAUDO STATICO RELATIVO ALL'INTERVENTO LAVORI DI RIQUALIFICAZIONE E ADEGUAMENTO EDIFICI SCOLASTICI 2022: PALESTRA DELLA SCUOLA DUE GIUGNO",
-    "authority": "Comune di Piacenza",
-    "location": "Piacenza, Italia",
-    "sector": "Servizi scolastici",
-    "contractor": null,
-    "procurementMethod": "Esito di gara",
-    "statusLabel": "Conclusa - Aggiudicata",
-    "summary": "Bozza generata da finding pubblico su Piacenza. Fonte primaria: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp. Dati mancanti rilevati: 2.",
-    "budgetPlanned": null,
-    "budgetActual": null,
-    "timelinePlannedDays": null,
-    "timelineActualDays": null,
-    "completionPct": 0,
-    "updatedAt": "2026-05-10",
-    "dataCoveragePct": 60,
-    "sourceCount": 1,
-    "sourceQuality": "medium",
-    "dossierStrength": "partial",
-    "dossierNote": "Dossier parziale generato da finding automatico: richiede revisione umana prima della pubblicazione.",
-    "valueKind": "not-published",
-    "valueNote": "Valore economico non disponibile nella ricerca grezza.",
-    "evidence": [
-      {
-        "label": "CIG",
-        "value": "BB34A9CCB1 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      },
-      {
-        "label": "Procedura",
-        "value": "Esito di gara (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      },
-      {
-        "label": "Data pubblicazione",
-        "value": "22/04/2026 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      },
-      {
-        "label": "Stato avanzamento",
-        "value": "Conclusa - Aggiudicata (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      }
-    ],
-    "missingFacts": [
-      "Importo/base di gara non estratto automaticamente.",
-      "Aggiudicatario/affidatario non estratto automaticamente."
-    ],
-    "sources": [
-      {
-        "label": "Portale Appalti Comune di Piacenza - Esiti",
-        "url": "https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp",
-        "note": "portale-appalti; confidenza high; status 200."
-      }
-    ],
-    "milestones": [
-      {
-        "date": "22/04/2026",
-        "label": "Data pubblicazione",
-        "note": "Data estratta automaticamente dalla fonte https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp; richiede verifica."
-      }
-    ]
-  },
-  {
-    "slug": "piacenza-ervizio-di-progettazione-direzione-lavori-rinnovo-cpi-in-essere-per-limplemantazi",
-    "code": "PC-RAW-20260510-07",
-    "title": "ERVIZIO DI PROGETTAZIONE, DIREZIONE LAVORI, RINNOVO CPI IN ESSERE, PER LIMPLEMANTAZIONE DELLE TECNICHE DI SICUREZZA ANTINCENDIO DEL SALONE POSTO AL PIANO PRIMO DI PALAZZO GOTICO MEDIANTE APPLICAZIONE DELLA FIRE SAFETY ENGINEERING AL FINE DELLOTTENIMENTO DI NUOVO CPI",
-    "authority": "Comune di Piacenza",
-    "location": "Piacenza, Italia",
-    "sector": "Spesa pubblica locale",
-    "contractor": null,
-    "procurementMethod": "Esito di gara",
-    "statusLabel": "Conclusa - Aggiudicata",
-    "summary": "Bozza generata da finding pubblico su Piacenza. Fonte primaria: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp. Dati mancanti rilevati: 2.",
-    "budgetPlanned": null,
-    "budgetActual": null,
-    "timelinePlannedDays": null,
-    "timelineActualDays": null,
-    "completionPct": 0,
-    "updatedAt": "2026-05-10",
-    "dataCoveragePct": 60,
-    "sourceCount": 1,
-    "sourceQuality": "medium",
-    "dossierStrength": "partial",
-    "dossierNote": "Dossier parziale generato da finding automatico: richiede revisione umana prima della pubblicazione.",
-    "valueKind": "not-published",
-    "valueNote": "Valore economico non disponibile nella ricerca grezza.",
-    "evidence": [
-      {
-        "label": "CIG",
-        "value": "BB3C789442 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      },
-      {
-        "label": "Procedura",
-        "value": "Esito di gara (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      },
-      {
-        "label": "Data pubblicazione",
-        "value": "17/04/2026 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      },
-      {
-        "label": "Stato avanzamento",
-        "value": "Conclusa - Aggiudicata (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      }
-    ],
-    "missingFacts": [
-      "Importo/base di gara non estratto automaticamente.",
-      "Aggiudicatario/affidatario non estratto automaticamente."
-    ],
-    "sources": [
-      {
-        "label": "Portale Appalti Comune di Piacenza - Esiti",
-        "url": "https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp",
-        "note": "portale-appalti; confidenza high; status 200."
-      }
-    ],
-    "milestones": [
-      {
-        "date": "17/04/2026",
-        "label": "Data pubblicazione",
-        "note": "Data estratta automaticamente dalla fonte https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp; richiede verifica."
-      }
-    ]
-  },
-  {
-    "slug": "piacenza-fornitura-e-posa-di-nuovo-refrigeratore-in-pompa-di-calore-da-installare-presso-g",
-    "code": "PC-RAW-20260510-08",
-    "title": "FORNITURA E POSA DI NUOVO REFRIGERATORE IN POMPA DI CALORE DA INSTALLARE PRESSO GLI UFFICI DI BORGO FAXHALL AL FINE DI DESTINARLI A CENTRO PER LIMPIEGO DELLAGENZIA REGIONALE DEL LAVORO",
-    "authority": "Comune di Piacenza",
-    "location": "Piacenza, Italia",
-    "sector": "Spesa pubblica locale",
-    "contractor": null,
-    "procurementMethod": "Esito di gara",
-    "statusLabel": "Conclusa - Aggiudicata",
-    "summary": "Bozza generata da finding pubblico su Piacenza. Fonte primaria: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp. Dati mancanti rilevati: 2.",
-    "budgetPlanned": null,
-    "budgetActual": null,
-    "timelinePlannedDays": null,
-    "timelineActualDays": null,
-    "completionPct": 0,
-    "updatedAt": "2026-05-10",
-    "dataCoveragePct": 60,
-    "sourceCount": 1,
-    "sourceQuality": "medium",
-    "dossierStrength": "partial",
-    "dossierNote": "Dossier parziale generato da finding automatico: richiede revisione umana prima della pubblicazione.",
-    "valueKind": "not-published",
-    "valueNote": "Valore economico non disponibile nella ricerca grezza.",
-    "evidence": [
-      {
-        "label": "CIG",
-        "value": "BB3D377C7D (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      },
-      {
-        "label": "Procedura",
-        "value": "Esito di gara (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      },
-      {
-        "label": "Data pubblicazione",
-        "value": "17/04/2026 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      },
-      {
-        "label": "Stato avanzamento",
-        "value": "Conclusa - Aggiudicata (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      }
-    ],
-    "missingFacts": [
-      "Importo/base di gara non estratto automaticamente.",
-      "Aggiudicatario/affidatario non estratto automaticamente."
-    ],
-    "sources": [
-      {
-        "label": "Portale Appalti Comune di Piacenza - Esiti",
-        "url": "https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp",
-        "note": "portale-appalti; confidenza high; status 200."
-      }
-    ],
-    "milestones": [
-      {
-        "date": "17/04/2026",
-        "label": "Data pubblicazione",
-        "note": "Data estratta automaticamente dalla fonte https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp; richiede verifica."
-      }
-    ]
-  },
-  {
-    "slug": "piacenza-affidamento-diretto-ai-sensi-dell-art-50-comma-1-lett-b-del-servizio-di-archiviaz",
-    "code": "PC-RAW-20260510-09",
-    "title": "AFFIDAMENTO DIRETTO AI SENSI DELL'ART. 50 COMMA 1 LETT. B DEL SERVIZIO DI ARCHIVIAZIONE DEI CONTRATTI STIPULATI, COMPRENSIVO DI ATTIVAZIONE, CONFIGURAZIONE E FORMAZIONE DEL PERSONALE , MEDIANTE IMPLEMENTAZIONE DELLA PIATTAFORMA URBISMART",
-    "authority": "Comune di Piacenza",
-    "location": "Piacenza, Italia",
-    "sector": "Spesa pubblica locale",
-    "contractor": null,
-    "procurementMethod": "Affidamento diretto",
-    "statusLabel": "Conclusa - Aggiudicata",
-    "summary": "Bozza generata da finding pubblico su Piacenza. Fonte primaria: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp. Dati mancanti rilevati: 2.",
-    "budgetPlanned": null,
-    "budgetActual": null,
-    "timelinePlannedDays": null,
-    "timelineActualDays": null,
-    "completionPct": 0,
-    "updatedAt": "2026-05-10",
-    "dataCoveragePct": 60,
-    "sourceCount": 1,
-    "sourceQuality": "medium",
-    "dossierStrength": "partial",
-    "dossierNote": "Dossier parziale generato da finding automatico: richiede revisione umana prima della pubblicazione.",
-    "valueKind": "not-published",
-    "valueNote": "Valore economico non disponibile nella ricerca grezza.",
-    "evidence": [
-      {
-        "label": "CIG",
-        "value": "BB43C5CC49 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      },
-      {
-        "label": "Procedura",
-        "value": "Affidamento diretto (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      },
-      {
-        "label": "Data pubblicazione",
-        "value": "15/04/2026 (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      },
-      {
-        "label": "Stato avanzamento",
-        "value": "Conclusa - Aggiudicata (fonte: https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp)"
-      }
-    ],
-    "missingFacts": [
-      "Importo/base di gara non estratto automaticamente.",
-      "Aggiudicatario/affidatario non estratto automaticamente."
-    ],
-    "sources": [
-      {
-        "label": "Portale Appalti Comune di Piacenza - Esiti",
-        "url": "https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp",
-        "note": "portale-appalti; confidenza high; status 200."
-      }
-    ],
-    "milestones": [
-      {
-        "date": "15/04/2026",
-        "label": "Data pubblicazione",
-        "note": "Data estratta automaticamente dalla fonte https://appalti.comune.piacenza.it/PortaleAppalti/it/ppgare_esiti_lista.wp; richiede verifica."
-      }
-    ]
+    "milestones": []
   }
 ] satisfies SpendingProject[];
