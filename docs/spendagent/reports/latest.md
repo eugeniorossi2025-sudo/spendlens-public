@@ -1,0 +1,53 @@
+# SpendAgent Daily Report - 2026-12-15
+
+## Sintesi
+
+| Voce | Valore |
+|------|--------|
+| Prodotto | SpendLens |
+| Live | https://public-spending-mvp.vercel.app |
+| Branch produzione | `main` |
+| Dossier totali | 18 |
+| Dossier critici | 0 |
+| Dossier da attenzionare | 18 |
+| Dossier verdi | 0 |
+| Fonti con URL | 20 |
+| Missing facts dichiarati | 44 |
+| Concessioni qualificate | 1 |
+| Totale pianificato | 254.150 € |
+| Totale valori affidamento/spesa diretta | 139.011 € |
+| DNS/IP live | `64.29.17.67`, `216.198.79.67` |
+
+## Rotte Live
+
+| Route | Status | Esito |
+|------|--------|-------|
+| `/` | 200 | OK |
+| `/dashboard` | 200 | OK |
+| `/methodology` | 200 | OK |
+| `/sources` | 200 | OK |
+| `/policy` | 200 | OK |
+
+## Ultimi Dossier Pubblicati
+
+| Codice | Dossier | Aggiornamento | Tipo valore |
+|--------|---------|---------------|-------------|
+| `PC-RAW-20261215-01` | RISANAMENTO E RIQUALIFICAZIONE DEL PARCO PUBBLICO "GIARDINO INFERMIERE VOLONTARIE C.R.I." DI VIA GRANDI IN ATTUAZIONE DEL PROGETTO "MIZAR, UN PROGETTO PER LA SICUREZZA URBANA INTEGRATA E LA PROMOZIONE SOCIALE DELLA ZONA DI VIALE DANTE E LIMITROFE DELLA CITT DI PIACENZA" | 2026-12-15 | not-published |
+| `PC-RAW-20261215-02` | PROCEDURA NEGOZIATA, AI SENSI DELLART. 76, COMMA 2 LETT. C) DEL D.LGS. 36/2023, PER L'AFFIDAMENTO DEL SERVIZIO INTEGRATO DI PROGETTAZIONE ESECUTIVA, PRODUZIONE ARTISTICA E MULTIMEDIALE, ALLESTIMENTO, MANUTENZIONE E DISALLESTIMENTO DELLA MOSTRA TEMPORANEA DALLA SELVA ALLA LUCE: IL CODICE LANDIANO, DANTE E I LINGUAGGI DEL VISIBILE DA SVOLGERSI PRESSO PALAZZO XNL PIACENZA (17 DICEMBRE 2026 18 APRILE 2027), A PARTIRE DAL 9 NOVEMBRE O DAL VERBALE DI CONSEGNA ANTICIPATA. | 2026-12-15 | not-published |
+| `PC-RAW-20261215-03` | SERVIZIO DI STREET TUTOR, IN ATTUAZIONE DEL PROGETTO MIZAR, UN PROGETTO PER LA SICUREZZA URBANA INTEGRATA E LA PROMOZIONE SOCIALE DELLA ZONA DI VIALE DANTE E LIMITROFE DELLA CITTA' DI PIACENZA | 2026-12-15 | not-published |
+| `PC-RAW-20261215-04` | PROCEDURA APERTA PER L'AFFIDAMENTO DEL SERVIZIO DI CONTROLLO QUALIT DELLA RISTORAZIONE SCOLASTICA PRESSO I NIDI DINFANZIA COMUNALI E LE SCUOLE STATALI DINFANZIA, PRIMARIE E SECONDARIE DI PRIMO GRADO DEL COMUNE DI PIACENZA, PER IL PERIODO DAL 01/09/2026 AL 31/07/2029. | 2026-12-15 | not-published |
+| `PC-RAW-20261215-05` | CONTRATTO ATTUATIVO N. 12 DELL'ACCORDO QUADRO APPROVATO CON DETERMINAZIONE N. 3843 DEL 23.12.2025 | 2026-12-15 | not-published |
+
+## Approvazione
+
+Per pubblicare dopo la revisione, commenta nella PR:
+
+```text
+APPROVATO PUBBLICA
+```
+
+Oppure avvia manualmente il workflow `SpendAgent Publish Approved` indicando il numero PR.
+
+## Verdetto
+
+**PRONTA PER APPROVAZIONE UMANA**
